@@ -1,7 +1,7 @@
 using TodoListApp;
 using TodoListApp.Commands;
 
-Console.WriteLine("Работу выполнили Капинус Илья Алексеевич и Халлыев Тимур Константинович.");
+Console.WriteLine("Работу выполнил Землянко Дмитрий.");
 
 FileManager.EnsureDataDirectory(FileManager.DataDirectoryPath);
 
