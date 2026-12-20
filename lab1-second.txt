@@ -1,1 +1,1 @@
-﻿Shared line: change in lab1-change branch after diverging
+﻿Shared line: resolved conflict - change in lab1-change branch
